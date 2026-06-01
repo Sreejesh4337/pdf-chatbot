@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+langchain-chroma
+langchain-community
+langgraph
+python-dotenv
+fastapi
+uvicorn[standard]
+pypdf
+chromadb
+python-multipart
+pydantic-settings
